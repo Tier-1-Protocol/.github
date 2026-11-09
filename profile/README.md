@@ -12,7 +12,7 @@ The engine processes sealed evidence. Source and corpora stay private by design 
 
 ## What is public
 
-- **Live product & demo:** https://tier-1-protocol-kfn8.bolt.host — a working PWA with the MCP endpoint live and verifiable from an external client.
+- **Website:** [Tier 1 Protocol](https://www.tier1protocol.network) — a working PWA with the MCP endpoint live and verifiable from an external client.
 - **The reference instance:** 581,368 sealed records from a real, documented case — one person's messages, email, filings, and financial records, reconciled end to end.
 - **The demonstrated result:** a paired-signature reconciliation of a documented device-intrusion dataset — odds ratio 270, Fisher p ≈ 5×10⁻²⁶, fragility of 27 membership flips, E-values 539.5 / 80.5 — written up with full derivations as a 473-page technical volume.
 - **The security layer:** a post-quantum sealed archive — XMSS-SHA-512 anchors countersigned with SLH-DSA (FIPS 205), threshold-custodied secrets, scheduled re-anchoring.
